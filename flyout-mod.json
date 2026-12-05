@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "id": "cockpit-excelence",
+  "name": "Cockpit Excelence",
+  "version": "0.4.4",
+  "description": "Configurable cockpit displays and controls for Flyout, with optional GPU rendering, aircraft page cleanup and MFD plugin buttons.",
+  "versionProbe": {
+    "target": "game",
+    "path": "Mods/FlyoutMFD.dll",
+    "kind": "assemblyVersion"
+  },
+  "install": [
+    {
+      "source": "Mods",
+      "target": "game",
+      "destination": "Mods"
+    },
+    {
+      "source": "Parts",
+      "target": "localLow",
+      "destination": "Mods/Parts"
+    }
+  ]
+}

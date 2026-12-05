@@ -1,3 +1,10 @@
+# Cockpit Excelence 0.4.4
+
+- **GPU Render** in Settings enables GPU drawing on supported flight displays for the current session.
+- **Clean up unused pages** lists orphaned pages for the current aircraft and removes them in one undoable edit. Switches and warning panels can share a page while retaining per-part settings.
+- Plugins can expose MFD buttons and per-aircraft settings. Camera widgets follow the page drawing order.
+- Audio warnings support a per-source threshold and an optional activity output. Round gauges, tables and additional physical control styles expand cockpit layouts.
+
 # Cockpit Excelence0.4.3
 
 - Automatic live editor-part registration and cockpit-layout saving/pre-launch

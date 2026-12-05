@@ -1,0 +1,76 @@
+newmtl Case
+Kd 0.095 0.095 0.104
+Ks 0.35 0.35 0.35
+Ns 70
+newmtl Trim
+Kd 0.055 0.065 0.075
+Ks 0.65 0.65 0.65
+Ns 100
+newmtl Seal
+Kd 0.014 0.019 0.022
+Ks 0.1 0.1 0.1
+Ns 12
+newmtl Metal
+Kd 0.31 0.34 0.35
+Ks 0.8 0.8 0.8
+Ns 120
+newmtl Screw
+Kd 0.018 0.022 0.026
+Ks 0.9 0.9 0.9
+Ns 100
+Pm 1
+Pr 0.28
+newmtl ScrewSlot
+Kd 0.004 0.005 0.006
+Ks 0.15 0.15 0.15
+Ns 30
+newmtl Knob
+Kd 0.035 0.043 0.048
+Ks 0.45 0.45 0.45
+Ns 60
+newmtl Indicator
+Kd 0.9 0.94 0.91
+newmtl Display
+Kd 1 1 1
+map_Kd Standby.png
+newmtl LampAmber
+Kd 0.085 0.052 0.01
+Ks 0.65 0.65 0.65
+Ns 100
+
+newmtl Rubber
+Kd 0.061 0.047 0.040
+Ks 0.06 0.06 0.06
+Ns 12
+newmtl Lens
+Kd 0.08 0.13 0.11
+Ks 0.90 0.90 0.90
+Ns 220
+newmtl GlassEdge
+Kd 0.18 0.27 0.23
+Ks 0.65 0.65 0.65
+Ns 180
+newmtl Legend
+Kd 0.68 0.70 0.65
+Ks 0.10 0.10 0.10
+Ns 20
+
+newmtl Leather
+Kd .166 .098 .074
+Ks .17 .14 .12
+Ns 40
+
+newmtl LeatherEdge
+Kd .105 .062 .047
+Ks .23 .17 .13
+Ns 40
+
+newmtl Brass
+Kd .41 .30 .16
+Ks .62 .47 .27
+Ns 40
+
+newmtl Smoke
+Kd .23 .173 .129
+Ks .46 .40 .34
+Ns 40

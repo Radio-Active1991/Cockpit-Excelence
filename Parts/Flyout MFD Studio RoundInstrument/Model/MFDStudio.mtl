@@ -1,0 +1,11 @@
+newmtl Case
+Kd .16 .18 .19
+Ks .25 .25 .25
+Ns 48
+newmtl Bezel
+Kd .08 .09 .10
+Ks .4 .4 .4
+Ns 64
+newmtl Display
+Kd 1 1 1
+map_Kd Standby.png

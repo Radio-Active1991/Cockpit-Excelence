@@ -1,5 +1,5 @@
 newmtl Case
-Kd 0.20 0.23 0.24
+Kd 0.115 0.124 0.126
 Ks 0.35 0.35 0.35
 Ns 70
 newmtl Trim
@@ -11,7 +11,7 @@ Kd 0.014 0.019 0.022
 Ks 0.1 0.1 0.1
 Ns 12
 newmtl Metal
-Kd 0.43 0.48 0.51
+Kd 0.31 0.34 0.35
 Ks 0.8 0.8 0.8
 Ns 120
 newmtl Screw
@@ -39,7 +39,7 @@ Ks 0.65 0.65 0.65
 Ns 100
 
 newmtl Rubber
-Kd 0.018 0.020 0.019
+Kd 0.039 0.041 0.039
 Ks 0.06 0.06 0.06
 Ns 12
 newmtl Lens

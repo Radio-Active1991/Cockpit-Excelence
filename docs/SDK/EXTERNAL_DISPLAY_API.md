@@ -1,12 +1,32 @@
-# External display API v1 — Cockpit Excelence 0.4.2
+# External display API v1 and interaction API v1
 
-Cockpit Excelence exposes a render-only source registry in **FlyoutMFD.dll**,
+Cockpit Excelence exposes an external display source registry in **FlyoutMFD.dll**,
 namespace `FlyoutMFD`. It is included in public0.4.2 and absent from public0.4.1.
 The matching SDK ZIP contains three simple producer examples, a standalone
 consumer check, a project template and an optional MelonLoader demo source.
 These checks verify the managed API; they do not establish native rendering
 or performance for a particular producer mod. Cameras/FLIR remain WIP.
 Created with OpenAI ChatGPT / Codex assistance; GPL-3.0, see LICENSE.
+
+## MFD buttons and plugin settings
+
+Cockpit Excelence 0.4.4-internal.23.render.4 adds `ExternalDisplays.InteractionApiVersion` (1) alongside the drawing API. Register commands and editable fields once on the handle returned by `ExternalDisplays.Register`.
+
+```csharp
+channel.SetSettingsTitle("Navigation"); // Optional in .render.5 and newer
+channel.RegisterToggle("grid", "Show grid", true);
+channel.RegisterNumber("scale", "Scale", 1f, .25f, 4f, .25f);
+channel.RegisterChoice("theme", "Theme", "Day", new[] { "Day", "Night" });
+channel.RegisterText("caption", "Caption", "Navigation");
+channel.RegisterButton("grid", "Toggle grid", (displayName, pageId) => {
+    bool enabled = channel.GetSetting("grid") == "true";
+    channel.TrySetSetting("grid", enabled ? "false" : "true");
+});
+```
+
+Assign the command using **Plugin Button** on a bezel key or a button widget. The callback runs once per action on the game thread with the target display name and the active page ID. A button does not need an external-content widget. Keep callbacks short. Disposing the channel removes its commands and editor fields. A saved binding becomes available again when its owner registers the same IDs.
+
+With an aircraft open, **Plugins** appears as soon as a source registers its first field. Fields appear in registration order. Set the page title with `SetSettingsTitle` or use the existing source name. A selector at the top switches between sources with settings. Existing .render.4 registrations and saved values use the same IDs. IDs use the same slug rules as sources. Each channel supports up to 64 buttons and 32 fields. Use `GetSetting` and `TrySetSetting` on the game thread. Numeric strings use invariant decimal points, toggle values are `true` and `false`, and choice values match their registered labels. Text allows up to 256 characters. Reading a registered field returns its default until an aircraft has a saved override. Writes require an active aircraft layout and return false for invalid input. Read the field again when you need the current value, including after switching aircraft. Frame publishing remains available from worker threads.
 
 ## Connect a source
 
@@ -68,8 +88,7 @@ Line uses two endpoints. Rectangle/Ellipse use x,y,width,height and optional
 fill/thickness. Text uses the widget's configured host font, with requested
 canvas text height. The host clips drawing to the widget and scales it with
 the chosen fit mode. Outlined primitives and text have minimum raster sizes.
-There is no arbitrary callback, script, custom shader, GPU-texture handle,
-camera ownership or readback contract in v1.
+Frame publishing uses owned image or drawing data. Button callbacks run separately when a bound action is pressed.
 
 `PublishRgba` replaces any prior commands; `PublishDrawing` releases any
 prior image. `PublishFrame` commits both layers. Images and command arrays

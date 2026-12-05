@@ -1,4 +1,4 @@
-# Cockpit Excelence 0.4.3 — Display SDK v1
+# Cockpit Excelence 0.4.4 — Display and interaction SDK
 
 This SDK lets another mod supply images, text and drawing commands to a normal
 Cockpit Excelence MFD/UFC page. Download the matching Runtime ZIP separately.
@@ -8,7 +8,7 @@ Created with OpenAI ChatGPT / Codex assistance. GPL-3.0; see LICENSE/NOTICE.
 
 ## Quick start
 
-1. Install Cockpit Excelence **0.4.3** normally, including Mods and Parts.
+1. Install Cockpit Excelence **0.4.4** normally, including Mods and Parts.
 2. Reference the matching installed or freshly compiled `FlyoutMFD.dll` when compiling your producer. Its
    version is the same as the runtime DLL; do not redistribute a second copy.
 3. Copy a provider class from `Source/SDK/Examples`, or use `DisplayProviderExample.cs`.
@@ -23,57 +23,41 @@ Examples and the exact editor keys:
 | --- | --- | --- |
 | HelloDisplayProvider | `hello-mod/hello` | Static text, background rectangle and line |
 | RgbaDisplayProvider | `image-mod/pattern` | Original RGBA gradient image plus text overlay |
-| DisplayProviderExample | `example-mod/status` | Heading text updated at up to 10 publications/s when requested |
+| DisplayProviderExample | `example-mod/status` | Show/hide the title, edit its text, set heading text size and choose units |
 
 The examples publish synthetic content, not native telemetry. The RGBA buffer
 is raw, tightly packed pixel data, not encoded PNG/JPEG bytes. Image rows use
 top-left origin by default. The host makes its own copy of published data.
 
+## Try a button and a setting
+
+The optional demo registers **Example navigation status**. Open an aircraft, go to **Plugins → Navigation display** and try **Show title**, **Title**, **Heading text size** and **Heading units**. On an MFD bezel key choose **Plugin Button → Example navigation status / Switch heading units**. In test mode or flight, pressing it switches between degrees and radians. The setting is shared by this source’s widgets on the current aircraft.
+
 ## Build and check without the game
 
-Requires **PowerShell 7** and the **.NET 6 runtime** installed locally. From
-the extracted SDK ZIP root:
+From the extracted Source ZIP root, run the following in PowerShell 7 with the .NET 6 runtime installed. Replace the example path with the DLL from the matching game ZIP or your build.
 
-```powershell
-pwsh -File ./SDK/Run-Smoke.ps1
-```
+~~~powershell
+pwsh -File ./Source/SDK/Run-Smoke.ps1 -HostDLL C:/path/to/FlyoutMFD.dll
+~~~
 
-This compiles and runs an independent consumer plus all three provider
-examples using system references and the included owned host DLL only. It
-does not install/start Flyout or load game/Unity/MelonLoader libraries.
-It checks registration, simple drawings, RGBA publication, validation and
-cleanup. The generated files go under `SDK/smoke-results`.
+This checks registration, drawing commands, image publication and cleanup with an independent consumer and the three examples. The output goes to `Source/SDK/smoke-results`.
 
-With a .NET 6-compatible **SDK** installed, the optional library template is:
+To compile the example provider library with a .NET 6-compatible SDK, run:
 
-```powershell
-dotnet build ./SDK/ExampleProvider.csproj -c Release
-```
-
-The template compiles provider classes, not an automatically loaded MelonMod.
-`Private=false` prevents copying the host DLL into that producer output.
-If using this SDK folder from Source.zip, supply your host path explicitly:
-
-```powershell
-pwsh -File ./Source/SDK/Run-Smoke.ps1 -HostDLL ./your-build/FlyoutMFD.dll
-dotnet build ./Source/SDK/ExampleProvider.csproj -p:FlyoutMfdAssembly=C:/path/to/FlyoutMFD.dll
-```
+~~~powershell
+dotnet build ./Source/SDK/ExampleProvider.csproj -c Release -p:FlyoutMfdAssembly=C:/path/to/FlyoutMFD.dll
+~~~
 
 ## Optional MelonLoader demo
 
-`DisplayDemoMod.cs` illustrates initialization, update and unload callbacks.
-It declares an additional dependency on the `FlyoutMFD` assembly. Compile it
-only against your own compatible Flyout/MelonLoader installation:
+To build the loadable demo with its plugin settings and button, provide your local game path and the matching host DLL:
 
-```powershell
-pwsh -File ./SDK/Build-Demo.ps1 -GamePath 'C:/path/to/Flyout'
-```
+~~~powershell
+pwsh -File ./Source/SDK/Build-Demo.ps1 -GamePath 'C:/path/to/Flyout' -HostDLL C:/path/to/FlyoutMFD.dll
+~~~
 
-Install the resulting `CockpitExcelenceSdkDemo.dll` yourself only if you want
-to try the synthetic `example-mod/status` source. The SDK does not install
-that demo and the Runtime ZIP does not contain it. In Source.zip, also pass
-`-HostDLL` to the matching built host. A real integration still needs testing
-in your own mod, loader lifecycle and cockpit layout.
+The demo produces `CockpitExcelenceSdkDemo.dll` and registers the synthetic source `example-mod/status`.
 
 ## Practical limits
 
@@ -87,9 +71,9 @@ in your own mod, loader lifecycle and cockpit layout.
   from a worker or mutate an input buffer concurrently with publication.
 - The widget shares normal host page refresh limits, power and external-view
   freezing. Publishing at 60 Hz does not force a 60 Hz screen update.
-- API v1 is render-only: no pointer callbacks, native controls, arbitrary
-  callbacks/shaders or GPU texture/camera handles. It is not a GPU-renderer
-  replacement. Cameras/FLIR/native GPS positioning remain WIP.
+- The drawing API remains at version 1. This host also exposes interaction API 1.
+  Register commands on a source and select **Plugin Button** on an MFD key.
+  Aircraft-specific fields appear in **Plugins** when a provider registers its first field. Use the selector at the top to switch providers.
 
 See [EXTERNAL_DISPLAY_API.md](EXTERNAL_DISPLAY_API.md) for the complete
 contract, limits, errors and lifetime rules, and the [wiki examples](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki/SDK-Examples).

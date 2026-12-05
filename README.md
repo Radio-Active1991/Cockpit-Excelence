@@ -2,7 +2,7 @@
 
 Configurable cockpit displays and physical controls for **Flyout**.
 
-**Public0.4.3** · Windows x64 / .NET6 IL2CPP ·70original parts
+**Public 0.4.4** · Windows x64 / .NET6 IL2CPP · 73 original parts
 
 [Download](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/latest) · [Wiki](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki) · [SDK/examples](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki/Mod-Integration-and-SDK)
 
@@ -32,50 +32,15 @@ avionics simulations. Cameras/FLIR/Mi8 video and native GPS targeting remain
 
 ![Actual owned part models](docs/parts-preview.png)
 
-## New in0.4.3
+## New in 0.4.4
 
-Cockpit layout edits save automatically; new editor parts register immediately
-and edits flush before launch. Native aircraft Save still retains placement,
-size and newly created axes. New HUDs start at10degree FoV; saved values remain.
-Own EO filters (BW/NV), gain/contrast and command zoom remain WIP.
-
-Revised paintable slider, curved lever with three grips and approved smooth,
-closed trim wheel retain the original bindings. Wheel indicator/crank hide
-independently and mounting can mirror with readable text. Scale/number color
-and pointer/rim color are separate; the lower number is hideable.
-
-Control image reuse avoids redraws for subpixel/rounded-value noise without
-rounding functional outputs. Repeated identical materials share a clone within
-one part. Safe Reload reads the primary file, preserves open edits on failure
-and prevents stale native appearance values from overriding the loaded layout.
+- **GPU Render** in Settings enables GPU drawing on supported flight displays for the current session.
+- **Clean up unused pages** lists orphaned pages for the current aircraft and removes them in one undoable edit. Switches and warning panels can share a page while retaining per-part settings.
+- Plugins can expose MFD buttons and per-aircraft settings. Camera widgets follow the page drawing order.
+- Audio warnings support a per-source threshold and an optional activity output. Round gauges, tables and additional physical control styles expand cockpit layouts.
 
 ## Downloads
 
-| Attached release asset | Contents |
-| --- | --- |
-| **Cockpit-Excelence-0.4.3.zip** | Only gamefiles, installation and license notices |
-| **Cockpit-Excelence-0.4.3-Source.zip** | Complete source, tests, model tools/assets, bilingual help and SDK/examples |
+[Game ZIP](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.4/Cockpit-Excelence-0.4.4.zip) · [Complete source ZIP with SDK](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.4/Cockpit-Excelence-0.4.4-Source.zip)
 
-**SHA-256 hashes appear in the release text.** No separate SDK, update,
-checksum or report attachments are published for0.4.3. Players need only the
-first ZIP. Install both Mods and Parts; preserve UserData, layouts and aircraft.
-Technical FlyoutMFD.dll and part IDs remain compatible.
-
-[Installation](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki/Installation) · [Release notes](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki/Release-0.4.3) · [Controls](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki/Drums-Slider-and-Potentiometer) · [HUD FoV](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki/HUD#adjusting-hud-fov) · [Performance](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki/Performance)
-
-## Verification and limits
-
-0.4.3 passed11793controlled checks in17suites,215compiled production
-contracts,911native references/14normal hooks and9445Unity proxy paths.
-222approved-control-model and586UFC geometry checks pass. All70parts are
-byte-identical to the accepted internal.5 assets. Source rebuild and independent
-SDK/example checks accompany the release verification.
-
-Controlled checks execute owned managed code/doubles; no native game/mod DLL
-was executed or game started by Codex. They do not establish in-game GPU,
-physics, visual acceptance or a particular FPS gain. Report versions,
-reproduction steps and relevant log excerpts for problems.
-
-Full source is the named Source ZIP, not GitHub's automatic repository snapshot.
-No foreign game/loader/mod binaries, private development log or third-party
-reference photograph is distributed.
+Open the game ZIP in Flyout Mod Installer and select **Install / Update**. The [installation guide](INSTALLATION.md) also covers manual installation. SHA-256 hashes are in the [release notes](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/tag/v0.4.4).
