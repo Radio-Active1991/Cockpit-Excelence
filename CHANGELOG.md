@@ -1,3 +1,14 @@
+# Cockpit Excelence 0.4.5
+
+- **Modular install.** Choose the helper, eight functional modules and ten aircraft packs in Flyout Mod Manager 2.1. All 73 parts keep their existing identifiers.
+- **Instruments.** Add an HSI, a digital attitude indicator, a landing gear display, a checklist, a trend graph, a dual needle, a scale tape, ECAM and EICAS. Round dials gain smoothing and two additional styles.
+- **Warning panels.** Choose between recessed cassettes, illuminated lenses and smoked glass. Reorder lamps with their complete trigger rules and colors.
+- **Physical controls.** Arc lever markings track the selected travel and detents. Sliders and arc levers offer safety stops and mechanical pointers. Choose pilot seats, stick mounts, throttle layouts, offsets and mirrored controls.
+- **Aircraft systems.** Select tanks on a top-down diagram, read hydraulic pressure and use supported NextSpawn autopilot modes. Updated RWR, CRT and cockpit models retain their part bindings.
+- **Performance.** Schedule due displays in one pass and share warning samples between change detection and painting. The configured display rate and paint budget still apply.
+
+See [Installation](INSTALLATION.md) for the one-time migration from 0.4.4.
+
 # Cockpit Excelence 0.4.4
 
 - **GPU Render** in Settings enables GPU drawing on supported flight displays for the current session.
@@ -5,7 +16,7 @@
 - Plugins can expose MFD buttons and per-aircraft settings. Camera widgets follow the page drawing order.
 - Audio warnings support a per-source threshold and an optional activity output. Round gauges, tables and additional physical control styles expand cockpit layouts.
 
-# Cockpit Excelence0.4.3
+# Cockpit Excelence 0.4.3
 
 - Automatic live editor-part registration and cockpit-layout saving/pre-launch
   flush. New HUDs default to10degrees; saved FoV/layouts/bindings remain.

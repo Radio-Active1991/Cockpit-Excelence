@@ -1,14 +1,14 @@
-# Cockpit Excelence 0.4.4 — Display and interaction SDK
+# Cockpit Excelence 0.4.5 — Display and interaction SDK
 
 This SDK lets another mod supply images, text and drawing commands to a normal
-Cockpit Excelence MFD/UFC page. Download the matching Runtime ZIP separately.
-The SDK is included in the complete Source ZIP under Source/SDK; players need only the runtime ZIP.
+Cockpit Excelence MFD/UFC page. Install the matching 0.4.5 release as described in INSTALLATION.md.
+The complete Source ZIP includes this SDK under Source/SDK. Players can skip the SDK.
 
 Created with OpenAI ChatGPT / Codex assistance. GPL-3.0; see LICENSE/NOTICE.
 
 ## Quick start
 
-1. Install Cockpit Excelence **0.4.4** normally, including Mods and Parts.
+1. Install Cockpit Excelence **0.4.5** with the Displays module and the parts for your cockpit.
 2. Reference the matching installed or freshly compiled `FlyoutMFD.dll` when compiling your producer. Its
    version is the same as the runtime DLL; do not redistribute a second copy.
 3. Copy a provider class from `Source/SDK/Examples`, or use `DisplayProviderExample.cs`.

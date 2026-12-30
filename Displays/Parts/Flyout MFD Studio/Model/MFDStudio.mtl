@@ -1,0 +1,45 @@
+newmtl Button
+Kd 0.13333 0.15686 0.18824
+Ks 0.22 0.22 0.22
+Ns 38
+
+newmtl Case
+Kd 0.19608 0.23922 0.28235
+Ks 0.19 0.19 0.19
+Ns 28
+
+newmtl Display
+Kd 1.00000 1.00000 1.00000
+Ks 0 0 0
+Ns 5
+map_Kd Standby.png
+
+newmtl Graphite
+Kd 0.12549 0.14902 0.16471
+Ks 0.23 0.23 0.23
+Ns 38
+
+newmtl Index
+Kd 0.83137 0.84314 0.78824
+Ks 0.09 0.09 0.09
+Ns 18
+
+newmtl Metal
+Kd 0.33725 0.39216 0.44706
+Ks 0.52 0.52 0.52
+Ns 72
+
+newmtl Screw
+Kd 0.18824 0.21176 0.21569
+Ks 0.74 0.74 0.74
+Ns 90
+
+newmtl ScrewSlot
+Kd 0.03137 0.03922 0.04314
+Ks 0.07 0.07 0.07
+Ns 15
+
+newmtl Seal
+Kd 0.06275 0.07843 0.09020
+Ks 0.09 0.09 0.09
+Ns 14

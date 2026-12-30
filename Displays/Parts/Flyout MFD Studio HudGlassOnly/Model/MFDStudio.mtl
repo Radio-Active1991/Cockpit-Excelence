@@ -1,0 +1,13 @@
+newmtl Display
+Kd 1 1 1
+map_Kd Standby.png
+
+newmtl GlassEdge
+Kd 0.439216 0.619608 0.600000
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl RingEdge
+Kd 0.450980 0.509804 0.513725
+Ks 0.6 0.6 0.6
+Ns 92

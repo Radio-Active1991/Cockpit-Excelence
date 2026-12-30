@@ -1,0 +1,53 @@
+newmtl Case
+Kd 0.203922 0.286275 0.286275
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl Display
+Kd 1 1 1
+map_Kd Standby.png
+
+newmtl Graphite
+Kd 0.145098 0.164706 0.176471
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl Index
+Kd 0.827451 0.831373 0.792157
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl KeyCap
+Kd 0.141176 0.160784 0.168627
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl Metal
+Kd 0.396078 0.443137 0.462745
+Ks 0.6 0.6 0.6
+Ns 92
+
+newmtl Screw
+Kd 0.160784 0.192157 0.200000
+Ks 0.6 0.6 0.6
+Ns 92
+
+newmtl ScrewSlot
+Kd 0.019608 0.023529 0.031373
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl Seal
+Kd 0.047059 0.062745 0.070588
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl SwitchEdge
+Kd 0.254902 0.286275 0.298039
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl Trim
+Kd 0.098039 0.117647 0.129412
+Ks 0.18 0.18 0.18
+Ns 29

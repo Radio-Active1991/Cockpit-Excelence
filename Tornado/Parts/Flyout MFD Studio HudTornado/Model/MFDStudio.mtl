@@ -1,0 +1,68 @@
+newmtl Case
+Kd 0.266667 0.274510 0.223529
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl Display
+Kd 1 1 1
+map_Kd Standby.png
+
+newmtl GlassEdge
+Kd 0.439216 0.619608 0.600000
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl Indicator
+Kd 0.929412 0.925490 0.886275
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl Knob
+Kd 0.090196 0.105882 0.121569
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl Legend
+Kd 0.937255 0.945098 0.870588
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl Lens
+Kd 0.141176 0.270588 0.266667
+Ks 0.6 0.6 0.6
+Ns 92
+
+newmtl Metal
+Kd 0.396078 0.443137 0.462745
+Ks 0.6 0.6 0.6
+Ns 92
+
+newmtl RingEdge
+Kd 0.450980 0.509804 0.513725
+Ks 0.6 0.6 0.6
+Ns 92
+
+newmtl Screw
+Kd 0.160784 0.192157 0.200000
+Ks 0.6 0.6 0.6
+Ns 92
+
+newmtl ScrewSlot
+Kd 0.019608 0.023529 0.031373
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl Seal
+Kd 0.047059 0.062745 0.070588
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl SwitchEdge
+Kd 0.254902 0.286275 0.298039
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl Trim
+Kd 0.098039 0.117647 0.129412
+Ks 0.18 0.18 0.18
+Ns 29

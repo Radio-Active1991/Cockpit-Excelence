@@ -1,46 +1,43 @@
 # Cockpit Excelence
 
-Configurable cockpit displays and physical controls for **Flyout**.
+Build a cockpit for **Flyout** with 73 configurable parts, aircraft-specific pages and physical controls. Version **0.4.5** for Windows x64 uses MelonLoader and .NET 6.
 
-**Public 0.4.4** · Windows x64 / .NET6 IL2CPP · 73 original parts
+[Download 0.4.5](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/tag/v0.4.5) · [Installation / Update](INSTALLATION.md) · [Wiki](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki) · [Complete source and SDK](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.5/Cockpit-Excelence-0.4.5-Source.zip)
 
-[Download](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/latest) · [Wiki](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki) · [SDK/examples](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki/Mod-Integration-and-SDK)
+## Choose the right download
 
-Created by **Radio-Active1991** with extensive programming, debugging,
-original-model and documentation assistance from **OpenAI ChatGPT / Codex**.
-GPL-3.0: [LICENSE](LICENSE).
+Close Flyout first. Keep the helper and all active modules on the same release.
 
-## Build your cockpit
+| Your installation | Download and order |
+| --- | --- |
+| New or already modular | [Manager 2.1](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.5/Cockpit-Excelence-0.4.5-Manager-2.1.zip) |
+| Mod Manager still manages 0.4.4 or another single package | [Helper migration](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.5/Cockpit-Excelence-0.4.5-Helper-Migration.zip), then immediately [Manager 2.1](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.5/Cockpit-Excelence-0.4.5-Manager-2.1.zip) |
+| Manually managed | [Manual](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.5/Cockpit-Excelence-0.4.5-Manual.zip) |
 
-- MFDs, HUDs, UFCs, warning panels, buttons, switches, knobs, real number drums,
-  LED values, gated H/ratchet shifters, slider, arc lever and trim handwheel.
-- Styles inspired by F/A-18, F-16A, Gripen, Eurofighter, Tornado, Soviet
-  instruments, Rafale, F-22, F-35 and JF-17; editable pages and F-35 split layout.
-- Flight/engine/fuel/stores/radar/RWR/navigation pages, transferable pages,
-  shared bezel shortcuts, scrolling, warnings/tones and supported stock actions.
-- HUD modes, masks, tapes, radar-altitude factors and per-part FoV; UFC decimal
-  or degree/minute coordinates; AP IAS/TAS/Mach targets on MFD/UFC/LED/drums.
-- Native motor/rocket/gearbox data, gear/clutch controls and separate gear LEDs.
-- Resolution/refresh/work limits, required-axis polling, unchanged-image reuse
-  and exterior-view freezing. Functional warnings/inputs remain active.
-- **Display SDK v1:** publish images/drawing commands into a normal widget;
-  three simple examples included in the complete Source ZIP, under Source/SDK.
+**Enable all parts used by your aircraft before opening it.** Saving a design with missing physical parts can remove them from the aircraft. The [installation guide](INSTALLATION.md) covers both German and English.
 
-These are Flyout-adapted configurable instruments, not full reference-aircraft
-avionics simulations. Cameras/FLIR/Mi8 video and native GPS targeting remain
-**WIP**. This is exclusively a cockpit mod.
+## Build your first panel
 
-![Actual owned part models](docs/parts-preview.png)
+1. Place an instrument in the hangar under **CE** or **Interior**. Open the editor with **Ctrl+F8** or the part menu.
+2. Select the display and choose **Pages** to add widgets. Choose **Displays → Controls** to edit annunciators and their triggers.
+3. Save your layout for this aircraft. Set the refresh rate and rendering options under **Settings**.
 
-## New in 0.4.4
+## New in 0.4.5
 
-- **GPU Render** in Settings enables GPU drawing on supported flight displays for the current session.
-- **Clean up unused pages** lists orphaned pages for the current aircraft and removes them in one undoable edit. Switches and warning panels can share a page while retaining per-part settings.
-- Plugins can expose MFD buttons and per-aircraft settings. Camera widgets follow the page drawing order.
-- Audio warnings support a per-source threshold and an optional activity output. Round gauges, tables and additional physical control styles expand cockpit layouts.
+- [Modules](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki/Modules) let you select eight functional modules and ten aircraft packs alongside the helper.
+- [Instruments](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki/Instruments) adds nine widgets, including HSI, ECAM, EICAS, dual needle, checklist and digital attitude. Round gauges support adjustable smoothing.
+- [Controls](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki/Drums-Slider-and-Potentiometer) include adjustable arc scales, detents, safety stops and mechanical pointers. [Cockpit](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki/Pilot-Station) lets you combine seats, sticks and throttles, change the mount and mirror the controls.
+- [Warning panels](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki/Warnings) have three selectable faces. Move a lamp and its rule as one item. [Display scheduling](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki/Performance) gives busy cockpits less repeated work.
+- Updated housings, RWR and CRT faces, graphical tank selection, hydraulic pressure and optional compatibility with the NextSpawn autopilot expand the cockpit editor.
 
-## Downloads
+![Hornet and Soviet warning panel styles](https://github.com/Radio-Active1991/Cockpit-Excelence/raw/main/docs/warning-panels.png)
 
-[Game ZIP](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.4/Cockpit-Excelence-0.4.4.zip) · [Complete source ZIP with SDK](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.4/Cockpit-Excelence-0.4.4-Source.zip)
+## More features
 
-Open the game ZIP in Flyout Mod Installer and select **Install / Update**. The [installation guide](INSTALLATION.md) also covers manual installation. SHA-256 hashes are in the [release notes](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/tag/v0.4.4).
+Configure MFDs, HUDs, UFCs, LEDs, mechanical counters, switches, shifters and audio warnings. Use flight, navigation, engine, radar and fuel data, transferable pages and the F-35 split layout. Camera and FLIR features remain experimental.
+
+## Source and credits
+
+The repository mirrors the Manager package folders. The named [Source ZIP](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.5/Cockpit-Excelence-0.4.5-Source.zip) includes the complete source, original parts, model tools, tests and Display SDK v1 examples. See [SDK integration](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki/Mod-Integration-and-SDK) and [license and source](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki/License-and-Source).
+
+Created by **Radio-Active1991** with programming, debugging, modeling and documentation assistance from **OpenAI ChatGPT / Codex**. Licensed under [GPL-3.0](https://github.com/Radio-Active1991/Cockpit-Excelence/blob/main/LICENSE).

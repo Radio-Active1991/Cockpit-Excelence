@@ -1,25 +1,49 @@
-# Cockpit Excelence 0.4.4
+# Cockpit Excelence 0.4.5
 
-## Installation mit dem Flyout Mod Installer
+Flyout · Windows x64 · MelonLoader · .NET 6
 
-Für Flyout 0.2504 mit MelonLoader 0.7.1 und .NET 6 unter Windows x64.
+## Installation und Update
 
-1. Flyout schließen und den Flyout Mod Installer öffnen.
-2. Unter **Open ZIP...** das Spielpaket **Cockpit-Excelence-0.4.4.zip** auswählen und **Install / Update** anklicken. Die mitgelieferte Datei `flyout-mod.json` ordnet die Mod-DLL und die 73 Teile ihren Zielordnern zu.
-3. Flyout starten und den Cockpit-Editor mit **Strg+F8** oder über das Teilemenü öffnen. Unter **Einstellungen → Leistungseinstellungen (alle Flugzeuge)** lässt sich **GPU Render** für die laufende Sitzung einschalten.
+Flyout vollständig schließen. Im [Release 0.4.5](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/tag/v0.4.5) das zur bisherigen Installation passende Paket wählen.
 
-Für die manuelle Installation `Mods/FlyoutMFD.dll` im Mods-Ordner der Spielinstallation ersetzen. Die Ordner aus `Parts` nach `%USERPROFILE%/AppData/LocalLow/Stonext Games/Flyout/Mods/Parts` kopieren. Eigene Flugzeuge und Layouts bleiben in ihren bisherigen Ordnern.
+| Bisherige Installation | Vorgehen mit Flyout Mod Manager 2.1 |
+| --- | --- |
+| Neu oder bereits modular | [Manager-2.1.zip](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.5/Cockpit-Excelence-0.4.5-Manager-2.1.zip) über **Open ZIP** öffnen und installieren. |
+| Der Manager verwaltet 0.4.4 oder ein anderes Einzelpaket | Erst [Helper-Migration.zip](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.5/Cockpit-Excelence-0.4.5-Helper-Migration.zip) installieren, unmittelbar danach [Manager-2.1.zip](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.5/Cockpit-Excelence-0.4.5-Manager-2.1.zip). Dazwischen Flyout geschlossen lassen. |
 
-## Install with Flyout Mod Installer
+Der Zwischenschritt gibt die bisher gemeinsam verwalteten Dateien für die neuen Module frei. Der Helper allein enthält nur die Haupt-DLL. Alle verwendeten Komponenten zusammen aktualisieren. Bei der ersten Installation am besten alle aktivieren.
 
-For Flyout 0.2504 with MelonLoader 0.7.1 and .NET 6 on Windows x64.
+**Vor dem Öffnen alle benötigten Teile aktivieren.** Beim Speichern mit fehlenden Bauteilen kann Flyout diese aus dem Flugzeug entfernen. Fehlt nur ein Widgetmodul, bleiben die Einstellungen erhalten.
 
-1. Close Flyout and open Flyout Mod Installer.
-2. Choose **Open ZIP...**, select **Cockpit-Excelence-0.4.4.zip**, then select **Install / Update**. The included manifest directs the DLL and all 73 parts to the appropriate folders.
-3. Start Flyout. Open the cockpit editor with **Ctrl+F8** or the part menu. Under **Settings → Performance settings (all aircraft)**, select **GPU Render** to enable it for this game session.
+### Manuell
 
-For a manual install, replace `Mods/FlyoutMFD.dll` in the game installation and copy the folders from `Parts` into `%USERPROFILE%/AppData/LocalLow/Stonext Games/Flyout/Mods/Parts`. Keep your aircraft, cockpit layouts and other mods in place.
+Das [Manual-Archiv](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.5/Cockpit-Excelence-0.4.5-Manual.zip) entpacken. Den Inhalt von `1-Game` in den Spielordner und den Inhalt von `2-LocalLow` nach `%USERPROFILE%/AppData/LocalLow/Stonext Games/Flyout` kopieren. Die Hauptdatei gehört nach `Mods/FlyoutMFD.dll`, die acht Modul-DLLs nach `UserData/FlyoutMFD/Modules` im Spielordner. Eigene Flugzeuge und Layouts bleiben in ihren bisherigen Ordnern.
+
+### Einstieg
+
+Im Hangar **CE** oder **Interior** öffnen. Über **Strg+F8** oder das Teilemenü den Editor starten. Das Modul **Instrumente** hängt von **Anzeigen & Navigation** ab. Die Panelstile und **Verschieben auf** findest du unter **Displays → Bedienung**. Die Winkel des Bogenhebels stehen unter **Darstellung**, die Raststufen unter **Bedienteil**. Das Layout speichern. Weitere Anleitungen stehen in der integrierten Hilfe und im [Wiki](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki).
+
+## Install or update
+
+Close Flyout. Open [release 0.4.5](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/tag/v0.4.5) and select the package for your installation method.
+
+| Current installation | Flyout Mod Manager 2.1 steps |
+| --- | --- |
+| New or already modular | Use **Open ZIP** to install [Manager-2.1.zip](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.5/Cockpit-Excelence-0.4.5-Manager-2.1.zip). |
+| Manager owns 0.4.4 or another single package | Install [Helper-Migration.zip](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.5/Cockpit-Excelence-0.4.5-Helper-Migration.zip), then immediately install [Manager-2.1.zip](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.5/Cockpit-Excelence-0.4.5-Manager-2.1.zip). Keep Flyout closed between steps. |
+
+The migration package releases ownership of the old shared files. It contains only the helper DLL. Update all active components together. Start with all components enabled.
+
+**Enable required physical parts before loading an aircraft.** Saving with missing parts can remove them from the design. Settings for unavailable widgets are retained.
+
+### Manual installation
+
+Extract [Manual.zip](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.5/Cockpit-Excelence-0.4.5-Manual.zip). Merge the contents of `1-Game` into the game directory and `2-LocalLow` into `%USERPROFILE%/AppData/LocalLow/Stonext Games/Flyout`. The main DLL belongs at `Mods/FlyoutMFD.dll`. Place all eight module DLLs in `UserData/FlyoutMFD/Modules` under the game directory. Leave existing aircraft and layouts in place.
+
+### Getting started
+
+Find the parts under **CE** or **Interior** in the hangar. Open the editor with **Ctrl+F8** or the part menu. Instruments depends on Displays. Use **Displays → Controls** for warning panel styles and **Move to**. Set arc lever limits under **Appearance** and detents under **Control**. Save the layout. See the in-game help or [Wiki](https://github.com/Radio-Active1991/Cockpit-Excelence/wiki).
 
 ## Source and SDK
 
-The release includes **Cockpit-Excelence-0.4.4-Source.zip** with the corresponding source, model assets, tests and SDK examples in `Source/SDK`. Both download hashes are in the [release notes](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/tag/v0.4.4).
+[Complete source, tests and SDK](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/download/v0.4.5/Cockpit-Excelence-0.4.5-Source.zip) · [License](https://github.com/Radio-Active1991/Cockpit-Excelence/blob/main/LICENSE) · [SHA-256 checksums](https://github.com/Radio-Active1991/Cockpit-Excelence/releases/tag/v0.4.5)

@@ -1,0 +1,23 @@
+newmtl Case
+Kd 0.192157 0.227451 0.243137
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl Display
+Kd 1 1 1
+map_Kd Standby.png
+
+newmtl Metal
+Kd 0.396078 0.443137 0.462745
+Ks 0.6 0.6 0.6
+Ns 92
+
+newmtl RedCap
+Kd 0.690196 0.200000 0.152941
+Ks 0.18 0.18 0.18
+Ns 29
+
+newmtl Seal
+Kd 0.047059 0.062745 0.070588
+Ks 0.18 0.18 0.18
+Ns 29

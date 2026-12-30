@@ -1,24 +1,297 @@
 {
-  "formatVersion": 1,
-  "id": "cockpit-excelence",
+  "formatVersion": 2,
   "name": "Cockpit Excelence",
-  "version": "0.4.4",
-  "description": "Configurable cockpit displays and controls for Flyout, with optional GPU rendering, aircraft page cleanup and MFD plugin buttons.",
-  "versionProbe": {
-    "target": "game",
-    "path": "Mods/FlyoutMFD.dll",
-    "kind": "assemblyVersion"
-  },
-  "install": [
+  "version": "0.4.5",
+  "components": [
     {
-      "source": "Mods",
-      "target": "game",
-      "destination": "Mods"
+      "id": "cockpit-excelence",
+      "name": "Cockpit Excelence - Helper",
+      "version": "0.4.5",
+      "kind": "mod",
+      "install": [
+        {
+          "source": "Core/Mods",
+          "target": "game",
+          "destination": "Mods"
+        }
+      ]
     },
     {
-      "source": "Parts",
-      "target": "localLow",
-      "destination": "Mods/Parts"
+      "id": "cockpit-excelence.displays",
+      "parentMod": "cockpit-excelence",
+      "name": "Cockpit Excelence - Anzeigen & Navigation",
+      "kind": "module",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "Displays/Modules",
+          "target": "game",
+          "destination": "UserData/FlyoutMFD/Modules"
+        },
+        {
+          "source": "Displays/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ]
+    },
+    {
+      "id": "cockpit-excelence.controls",
+      "parentMod": "cockpit-excelence",
+      "name": "Cockpit Excelence - Bedienelemente",
+      "kind": "module",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "Controls/Modules",
+          "target": "game",
+          "destination": "UserData/FlyoutMFD/Modules"
+        },
+        {
+          "source": "Controls/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ]
+    },
+    {
+      "id": "cockpit-excelence.warnings",
+      "parentMod": "cockpit-excelence",
+      "name": "Cockpit Excelence - Warnungen & Audio",
+      "kind": "module",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "Warnings/Modules",
+          "target": "game",
+          "destination": "UserData/FlyoutMFD/Modules"
+        },
+        {
+          "source": "Warnings/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ]
+    },
+    {
+      "id": "cockpit-excelence.sensors",
+      "parentMod": "cockpit-excelence",
+      "name": "Cockpit Excelence - Radar & Selbstschutz",
+      "kind": "module",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "Sensors/Modules",
+          "target": "game",
+          "destination": "UserData/FlyoutMFD/Modules"
+        },
+        {
+          "source": "Sensors/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ]
+    },
+    {
+      "id": "cockpit-excelence.optics",
+      "parentMod": "cockpit-excelence.displays",
+      "name": "Cockpit Excelence - Kameras & Optik",
+      "kind": "module",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "Optics/Modules",
+          "target": "game",
+          "destination": "UserData/FlyoutMFD/Modules"
+        }
+      ]
+    },
+    {
+      "id": "cockpit-excelence.sights",
+      "parentMod": "cockpit-excelence",
+      "name": "Cockpit Excelence - Visiere & Außenlasten",
+      "kind": "module",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "Sights/Modules",
+          "target": "game",
+          "destination": "UserData/FlyoutMFD/Modules"
+        },
+        {
+          "source": "Sights/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ]
+    },
+    {
+      "id": "cockpit-excelence.pilot",
+      "parentMod": "cockpit-excelence",
+      "name": "Cockpit Excelence - Sitze & Steuerung",
+      "kind": "module",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "Pilot/Modules",
+          "target": "game",
+          "destination": "UserData/FlyoutMFD/Modules"
+        }
+      ]
+    },
+    {
+      "id": "cockpit-excelence.instruments",
+      "parentMod": "cockpit-excelence.displays",
+      "name": "Cockpit Excelence - Instrumente / Instruments",
+      "kind": "module",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "Instruments/Modules",
+          "target": "game",
+          "destination": "UserData/FlyoutMFD/Modules"
+        }
+      ]
+    },
+    {
+      "id": "cockpit-excelence.f16",
+      "parentMod": "cockpit-excelence.displays",
+      "name": "Cockpit Excelence - F-16A",
+      "kind": "plugin",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "F16/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ]
+    },
+    {
+      "id": "cockpit-excelence.fa18",
+      "parentMod": "cockpit-excelence.displays",
+      "name": "Cockpit Excelence - F/A-18",
+      "kind": "plugin",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "Fa18/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ]
+    },
+    {
+      "id": "cockpit-excelence.f22",
+      "parentMod": "cockpit-excelence.displays",
+      "name": "Cockpit Excelence - F-22",
+      "kind": "plugin",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "F22/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ]
+    },
+    {
+      "id": "cockpit-excelence.f35",
+      "parentMod": "cockpit-excelence.displays",
+      "name": "Cockpit Excelence - F-35",
+      "kind": "plugin",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "F35/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ]
+    },
+    {
+      "id": "cockpit-excelence.typhoon",
+      "parentMod": "cockpit-excelence.displays",
+      "name": "Cockpit Excelence - Eurofighter",
+      "kind": "plugin",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "Typhoon/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ]
+    },
+    {
+      "id": "cockpit-excelence.tornado",
+      "parentMod": "cockpit-excelence.displays",
+      "name": "Cockpit Excelence - Tornado",
+      "kind": "plugin",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "Tornado/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ]
+    },
+    {
+      "id": "cockpit-excelence.gripen",
+      "parentMod": "cockpit-excelence.displays",
+      "name": "Cockpit Excelence - Gripen",
+      "kind": "plugin",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "Gripen/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ]
+    },
+    {
+      "id": "cockpit-excelence.rafale",
+      "parentMod": "cockpit-excelence.displays",
+      "name": "Cockpit Excelence - Rafale",
+      "kind": "plugin",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "Rafale/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ]
+    },
+    {
+      "id": "cockpit-excelence.su30",
+      "parentMod": "cockpit-excelence.displays",
+      "name": "Cockpit Excelence - Su-30",
+      "kind": "plugin",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "Su30/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ]
+    },
+    {
+      "id": "cockpit-excelence.jf17",
+      "parentMod": "cockpit-excelence.displays",
+      "name": "Cockpit Excelence - JF-17",
+      "kind": "plugin",
+      "version": "0.4.5",
+      "install": [
+        {
+          "source": "Jf17/Parts",
+          "target": "localLow",
+          "destination": "Mods/Parts"
+        }
+      ]
     }
   ]
 }
